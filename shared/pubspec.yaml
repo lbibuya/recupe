@@ -1,0 +1,12 @@
+name: fasocolis_shared
+description: Configuration et types partagés par les applications FasoColis.
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.8.2

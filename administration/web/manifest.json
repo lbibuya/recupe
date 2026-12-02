@@ -1,0 +1,8 @@
+{
+  "name": "FasoColis Administration",
+  "short_name": "Admin FasoColis",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#FF6B00"
+}
